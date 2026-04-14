@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+Check out my work here!:
+https://linktr.ee/1000charles1000
 <!--
 **Charlguo/Charlguo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
